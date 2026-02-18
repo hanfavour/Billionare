@@ -1,48 +1,122 @@
 <!DOCTYPE html>
-whee<html>
+<html lang="en">
 <head>
-  <title>Rihanna's First Website</title>
-</head> 
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Rihanna's First Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billionaire Vibes 💎</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
   <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
     body {
-      background-color: black;
-      color: white;
-      text-align: center;
-      font-family: Arial;
-      border: 5px solid hotpink;
-      margin: 20px;
+      background: linear-gradient(to bottom right, #ffe6f0, #fff6e6);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: auto;
       padding: 20px;
+      text-align: center;
     }
 
-    h1 {
-      color: gold;
-      font-size: 50px;
-      text-shadow: 0 0 10px hotpink;
+    /* Header */
+    header {
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #555;
     }
 
-    p {
-      font-size: 20px;
-      color: hotpink;
+    /* Button */
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin: 20px 0;
+      background: #ff4d6d;
+      color: white;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff1a3c;
+      transform: scale(1.05);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    /* Responsive */
+    @media(max-width: 600px){
+      header h1 {
+        font-size: 2.2em;
+      }
+      .btn {
+        padding: 10px 20px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>Hello World 🌍</h1>
-  <p>I’m building my rich girl empire.</p>
-  <p style="color: hotpink; font-size: 24px;">Pink is power!</p>
-  <button onclick="alert('Future millionaire loading...')" style="background: hotpink; color: white; border: none; padding: 15px 30px; font-size: 20px; border-radius: 8px; margin-top: 20px; cursor: pointer;">Click Me</button>
 
-  <div style="margin-top: 40px;">
-    <h2 style="color: hotpink;">My Photo Gallery</h2>
-    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-      <img src="https://images.unsplash.com/photo-1517841905240-472c3c3ad7ea?auto=format&fit=crop&w=200&q=80" alt="Gallery 1" style="width: 200px; height: 200px; object-fit: cover; border: 3px solid hotpink; border-radius: 12px;">
-      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=200&q=80" alt="Gallery 2" style="width: 200px; height: 200px; object-fit: cover; border: 3px solid hotpink; border-radius: 12px;">
-      <img src="https://images.unsplash.com/photo-1465101046530-73398c7f3b43?auto=format&fit=crop&w=200&q=80" alt="Gallery 3" style="width: 200px; height: 200px; object-fit: cover; border: 3px solid hotpink; border-radius: 12px;">
+  <header>
+    <h1>Classy Filfthy Rich</h1>
+    <p>Welcome to my first website — building my rich girl empire, one click at a time!</p>
+    <a href="#gallery" class="btn">See My Gallery</a>
+  </header>
+
+  <div class="container" id="gallery">
+    <h2>My Fun Moments 📸</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/300x200?text=Photo+1" alt="Gallery Photo 1">
+      <img src="https://via.placeholder.com/300x200?text=Photo+2" alt="Gallery Photo 2">
+      <img src="https://via.placeholder.com/300x200?text=Photo+3" alt="Gallery Photo 3">
+      <img src="https://via.placeholder.com/300x200?text=Photo+4" alt="Gallery Photo 4">
     </div>
   </div>
+
+  <footer>
+    &copy; 2026 hanfavour | All Rights Reserved
+  </footer>
+
 </body>
 </html>
